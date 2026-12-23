@@ -1,0 +1,1 @@
+import{E as e,R as t,Yt as n}from"./index-DiwdKNr4.js";import{A as r}from"./utils-9hyJIpl7.js";var i=n();function a({priority:n}){return(0,i.jsx)(e,{tone:r(n),children:t(n)})}function o({condition:n}){let r=n===`GOOD`?`green`:n===`ATTENTION`?`amber`:n===`CRITICAL`?`red`:`gray`,a=n===`NOT_APPLICABLE`?`N/A`:t(n);return(0,i.jsx)(e,{tone:r,children:a})}export{a as n,o as t};

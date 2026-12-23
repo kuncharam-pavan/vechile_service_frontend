@@ -1,0 +1,1 @@
+import{Jt as e}from"./index-DiwdKNr4.js";function t(){let{user:t,can:n}=e(),r=t,i=r?.role??``,a=r?.mechanic?.id??null,o=i===`MECHANIC`;return{can:n,role:i,mechanicId:a,isMechanic:o,ownsJob:e=>!o||!!a&&e.mechanicId===a,userName:r?.name??``}}export{t};
